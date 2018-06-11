@@ -1,0 +1,19 @@
+For development we will create some different Test Cases (TC).
+
+**Test Case: UBCD4Win**  
+Here we use the software that was included in the UBCD4Win that is still maintained.  
+You can test the software with a Virtual Machine (VM) to see if the software works on ReactOS...  
+...or test it as a Live CD.  
+Releases will be labeled with the extension 'TCU' at the end.  
+
+**Test Case: Hirens**  
+Here we use the free software that was included in the Hiren's Boot CD that is still maintained.  
+You can test the software with a Virtual Machine (VM) to see if the software works on ReactOS...  
+...or test it as a Live CD.  
+Releases will be labeled with the extension 'TCH' at the end.  
+
+**Test Case: New**  
+Here we use our own selected, up-to-date free software.  
+You can test the software with a Virtual Machine (VM) to see if the software works on ReactOS...  
+...or test it as a Live CD to see if the software works on this read-only enviroment.  
+Releases will be labeled with the extension 'TCN' at the end.  
