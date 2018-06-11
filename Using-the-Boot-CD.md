@@ -1,5 +1,6 @@
 For testing you can use the Boot CD in a Virtual Machine (VM).  
-You can use VirtualBox for this: https://www.virtualbox.org/  
+We will also release ReactOS-only-VMs for testing...  
+You can use VirtualBox as a VM: https://www.virtualbox.org/  
 
 Here will follow some instructions about creating the CD or using it on a USB-Stick, later...  
 
