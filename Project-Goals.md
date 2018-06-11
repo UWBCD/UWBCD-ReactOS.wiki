@@ -14,3 +14,9 @@ https://github.com/UWBCD/UWBCD-REACTOS/wiki/Software-List:-Hiren's
 **ReactOS Enviroment**  
 The Boot CD should be based on the LiveCD of ReactOS and should use the original ReactOS Boot Loader (FreeLoader).  
 https://reactos.org/wiki/FreeLoader  
+<br>
+<br>
+<br>
+What we don't want to include:
+- Warez - we will only use software under the license OpenSource, FreeWare, ShareWare & TrailWare
+- Software, were special Boot CDs already exist
