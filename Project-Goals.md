@@ -11,6 +11,11 @@ The Boot CD should also be feature equal with the free software included in the 
 https://github.com/UWBCD/UWBCD-REACTOS/wiki/Software-List:-UBCD4Win  
 https://github.com/UWBCD/UWBCD-REACTOS/wiki/Software-List:-Hiren's  
 
+**Releases**
+Maybe we make different versions with different sizes.  
+For now we have different Test Cases (TC) that can be used.  
+Look at: https://github.com/UWBCD/UWBCD-REACTOS/wiki/Test-Cases  
+
 **ReactOS Enviroment**  
 The Boot CD should be based on the LiveCD of ReactOS and should use the original ReactOS Boot Loader (FreeLoader).  
 https://reactos.org/wiki/FreeLoader  
