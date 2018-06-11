@@ -17,3 +17,8 @@ Here we use our own selected, up-to-date free software.
 You can test the software with a Virtual Machine (VM) to see if the software works on ReactOS...  
 ...or test it as a Live CD to see if the software works on this read-only enviroment.  
 Releases will be labeled with the extension 'TCN' at the end.  
+<br>
+<br>
+We will release ReactOS-VMs and UWBCDs for testing...  
+Here you can find instructions on using the Boot CD:  
+https://github.com/UWBCD/UWBCD-REACTOS/wiki/Using-the-Boot-CD  
