@@ -1,0 +1,16 @@
+Here we list some of our Project Goals...
+
+**In General**  
+Goal is to create a free Boot CD (All-in-one-Solution) for system repair that is based on a Windows-compatible OS.  
+The 'Windows-compatible OS' we use (the only one that exist) is ReactOS.  
+https://www.reactos.org/  
+
+**Feature Equality**  
+The created Boot CD should be a replacement for the discontinued Ultimate Boot CD 4 Windows (UBCD4Win). The Boot CD should be feature equal.  
+The Boot CD should also be feature equal with the free software included in the discontinued Hiren's Boot CD.  
+https://github.com/UWBCD/UWBCD-REACTOS/wiki/Software-List:-UBCD4Win  
+https://github.com/UWBCD/UWBCD-REACTOS/wiki/Software-List:-Hiren's  
+
+**ReactOS Enviroment**  
+The Boot CD should be based on the LiveCD of ReactOS and should use the original ReactOS Boot Loader (FreeLoader).  
+https://reactos.org/wiki/FreeLoader  
