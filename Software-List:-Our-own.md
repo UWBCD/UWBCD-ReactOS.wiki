@@ -6,7 +6,7 @@ Here is a list of new, up-to-date, free software that is suggested to be include
 | --- | --- | --- |
 | Mozilla | Firefox ESR | https://www.mozilla.org/en-US/firefox/organizations/all/ |
 | XnSoft | XnViewMp | https://www.xnview.com/en/xnviewmp/ |
-| | VLC | |
+| VideoLAN | VLC | https://www.videolan.org/vlc/index.html |
 | Adobe | Acrobat Reader | |
 | | 7-Zip | |
 | | Double Commander | |
