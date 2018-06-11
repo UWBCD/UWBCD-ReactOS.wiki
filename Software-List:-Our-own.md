@@ -2,23 +2,29 @@ Here is a list of new, up-to-date, free software that is suggested to be include
 <br>
 <br>
 
-| Vendor: | Name: | URL: |
-| --- | --- | --- |
-| Mozilla | Firefox ESR | https://www.mozilla.org/en-US/firefox/organizations/all/ |
-| XnSoft | XnViewMp | https://www.xnview.com/en/xnviewmp/ |
-| VideoLAN | VLC | https://www.videolan.org/vlc/index.html |
-| Adobe | Acrobat Reader | |
-| | 7-Zip | |
-| | Double Commander | |
-| | Notepad++ | |
-| Avast | | |
-| | Spybot S&D | |
-| MiniTool | Partition Wizard Free | |
-| | Recuva | |
-| Puran | File Recovery | |
-| | Eraser | |
-| | UltraDefrag | |
+| L: | Vendor: | Name: | URL: |
+| --- | --- | --- | --- |
+| O | Mozilla | Firefox ESR | https://www.mozilla.org/en-US/firefox/organizations/all/ |
+| F | XnSoft | XnViewMp | https://www.xnview.com/en/xnviewmp/ |
+| O | VideoLAN | VLC | https://www.videolan.org/vlc/index.html |
+| F | Adobe | Acrobat Reader | https://get.adobe.com/de/reader/otherversions/ |
+| O | Private | 7-Zip | https://www.7-zip.org/ |
+| O | Private | Double Commander | https://doublecmd.sourceforge.io/ |
+| O | Private | Notepad++ | https://notepad-plus-plus.org/ |
+| F | Avast | Free Antivirus | https://www.avast.com/en-us/free-antivirus-download |
+| F | Safer-Networking | Spybot Search & Destroy (S&D) | https://www.safer-networking.org/dl/ |
+| F | MiniTool | Partition Wizard Free | https://www.partitionwizard.com/download.html |
+| F | CCleaner | Recuva | https://www.ccleaner.com/recuva/download |
+| F | Puran Software | File Recovery | http://www.puransoftware.com/File-Recovery-Download.html |
+| O | Private | Eraser | https://eraser.heidi.ie/download/ |
+| O | Private | UltraDefrag | http://ultradefrag.sourceforge.net/de/index.html?download |
 
 <br>
+
+Licenses (L):
+- O: OpenSource
+- F: FreeWare
+
 <br>
+
 Discussion in the forum: https://groups.google.com/forum/#!topic/uwbcd/U4T3hzILXuQ  
