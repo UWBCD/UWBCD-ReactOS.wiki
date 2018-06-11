@@ -20,3 +20,5 @@ https://reactos.org/wiki/FreeLoader
 What we don't want to include:
 - Warez - we will only use software under the license OpenSource, FreeWare, ShareWare & TrailWare
 - Software, were special Boot CDs already exist
+
+If you want to use also a software were a Boot CD exist for (e.g. Antivirus Solution), then you can have a look at this Guide about making a Multiboot-USB-Stick: https://github.com/LV-Crew/Multiboot-USB-Stick
