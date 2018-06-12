@@ -15,8 +15,12 @@ Releases will be labeled with the extension 'TCH' at the end.
 **Test Case: New**  
 Here we use our own selected, up-to-date free software.  
 You can test the software with a Virtual Machine (VM) to see if the software works on ReactOS...  
-...or test it as a Live CD to see if the software works on this read-only enviroment.  
+...or test it as a Live CD to see if the software works on this read-only environment.  
 Releases will be labeled with the extension 'TCN' at the end.  
+
+**Test Case: New-Old**  
+Almost like the Test Case 'New', but with older, from the ReactOS Community tested versions.  
+Releases will be labeled with the extension 'TCNO' at the end.  
 <br>
 <br>
 We will release ReactOS-VMs and UWBCDs for testing...  
