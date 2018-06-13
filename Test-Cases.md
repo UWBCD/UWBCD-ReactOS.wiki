@@ -18,9 +18,10 @@ You can test the software with a Virtual Machine (VM) to see if the software wor
 ...or test it as a Live CD to see if the software works on this read-only environment.  
 Releases will be labeled with the extension 'TCN' at the end.  
 
-**Test Case: New-Old**  
-Almost like the Test Case 'New', but with older, from the ReactOS Community tested versions.  
-Releases will be labeled with the extension 'TCNO' at the end.  
+**Test Case: ReactOS**  
+Almost like the Test Case 'New', but with from the ReactOS Community tested software/versions.  
+Releases will be labeled with the extension 'TCR' at the end.  
+https://github.com/UWBCD/UWBCD-REACTOS/wiki/Test-Case:-ReactOS  
 <br>
 <br>
 We will release ReactOS-VMs and UWBCDs for testing...  
