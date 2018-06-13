@@ -2,7 +2,7 @@ Here is a list of new, up-to-date, free software that is suggested to be include
 <br>
 <br>
 
-| L: | Vendor: | Name: | URL: |
+| L: | Company: | Name: | URL: |
 | --- | --- | --- | --- |
 | O | Mozilla | Firefox ESR | https://www.mozilla.org/en-US/firefox/organizations/all/ |
 | F | XnSoft | XnViewMp | https://www.xnview.com/en/xnviewmp/ |
