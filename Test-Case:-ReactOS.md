@@ -12,6 +12,9 @@ Here more about our Test Cases: https://github.com/UWBCD/UWBCD-REACTOS/wiki/Test
 In this Test Case we use a 'VGal Build' because of the better USB-Support.  
 http://vgal.ru.com/category/reactos/  
 
+And here is the list of software we included (just they with status 'Works'):  
+https://github.com/UWBCD/UWBCD-REACTOS/wiki/Software-List:-ReactOS  
+
 <br>
 
 How we created the VM/CD:  
