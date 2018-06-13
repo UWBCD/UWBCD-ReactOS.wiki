@@ -3,7 +3,7 @@ You can test the CD with a Virtual Machine (VM) to see if it fits already your n
 ...or test the Live CD in a VM to see if the software works on this read-only environment...  
 ...or already try to work with this Live CD.  
 
-Releases will be labeled with the extension 'TCNO' at the end.  
+Releases will be labeled with the extension 'TCR' at the end.  
 
 Here more about our Test Cases: https://github.com/UWBCD/UWBCD-REACTOS/wiki/Test-Cases  
 
@@ -11,6 +11,8 @@ Here more about our Test Cases: https://github.com/UWBCD/UWBCD-REACTOS/wiki/Test
 
 How we created the VM/CD:  
 We copied the LiveCD-ISO with clonezilla into a VirtualBox VM.  
+
+**AND HERE WE STICK !!! ^^**  
 
 If you run into errors by booting clonezilla in the VM, check this:  
 https://hereirestinremorse.wordpress.com/virtualbox/this-kernel-requires-an-x86-64-cpu-but-only-detected-an-i686-cpu-unable-to-boot-please-use-a-kernel-appropriate-for-your-cpu/  
