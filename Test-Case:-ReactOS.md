@@ -17,7 +17,7 @@ https://github.com/UWBCD/UWBCD-REACTOS/wiki/Software-List:-ReactOS
 
 <br>
 
-How we created the VM/CD:  
+**How we created the VM/CD:**  
 We copied the LiveCD-ISO with clonezilla into a VirtualBox VM.  
 
 **AND HERE WE STICK !!! ^^**  
