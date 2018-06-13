@@ -9,6 +9,11 @@ Here more about our Test Cases: https://github.com/UWBCD/UWBCD-REACTOS/wiki/Test
 
 <br>
 
+In this Test Case we use a 'VGal Build' because of the better USB-Support.  
+http://vgal.ru.com/category/reactos/  
+
+<br>
+
 How we created the VM/CD:  
 We copied the LiveCD-ISO with clonezilla into a VirtualBox VM.  
 
