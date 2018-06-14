@@ -1,0 +1,1 @@
+If your ReactOS crash while booting, try a VGal build.
