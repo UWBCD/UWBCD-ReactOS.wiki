@@ -25,8 +25,10 @@ Boot your stick and install your software.
 
 **7.) Copy your stick into the ISO**  
 Copy the content of your stick with UltraISO into the empty ISO-File.  
+Use this empty ISO because it includes the original ReactOS-Bootloader 'FreeLoader'!  
 https://www.ezbsystems.com/ultraiso/index.html  
 https://github.com/UWBCD/UWBCD-ReactOS/blob/master/ReactOS_-_Empty_ISO/ReactOS_-_Empty_ISO.iso  
+https://reactos.org/wiki/FreeLoader  
 
 **8.) Customize your UBCD**  
 Follow this How-To about customizing the UBCD: http://www.ultimatebootcd.com/customize.html  
