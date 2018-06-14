@@ -11,7 +11,8 @@ Or use one of our builds from https://github.com/UWBCD/UWBCD-ReactOS/releases an
 **3.) Create a ReactOS-USB-Boot-Stick with Rufos**  
 Download Rufos from: https://rufus.ie/  
 You can also use our VHD-Files from https://github.com/UWBCD/UWBCD-ReactOS/releases. ;-)  
-**USE FAT32 AS FILE-SYSTEM!** Reason: https://www.reactos.org/wiki/File_Systems#NTFS
+**USE FAT32 AS FILE-SYSTEM!** Reason: https://www.reactos.org/wiki/File_Systems#NTFS  
+**IF YOU WANT TO CREATE VHD-IMAGES, USE A SMALL STICK, BECAUSE IT'S A 1:1-COPY!**  
 
 **4.) Collect your Software**  
 You can also use our collections from https://github.com/UWBCD/UWBCD-ReactOS/releases. ;-)  
