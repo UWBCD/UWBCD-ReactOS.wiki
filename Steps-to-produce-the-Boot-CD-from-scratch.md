@@ -1,4 +1,4 @@
-Steps to produce the Boot CD from scratch:  
+Steps to produce the Boot CD from scratch...  
 
 1.)  
 Download the Ultimate Boot CD from: http://www.ultimatebootcd.com/download.html  
