@@ -14,3 +14,6 @@ This step we will explain later... ^^
 4.)  
 Follow this How-To about customizing the UBCD: http://www.ultimatebootcd.com/customize.html  
 You can use the file in the folder UBCD_-_Config_File_for_ReactOS in our repository as a draft!  
+
+5.)  
+Follow the wiki https://github.com/UWBCD/UWBCD-REACTOS/wiki/Using-the-Boot-CD.
