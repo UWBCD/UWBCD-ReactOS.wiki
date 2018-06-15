@@ -33,4 +33,18 @@ https://web.archive.org/web/20131208175746/http://ubcd4win.com/contents.htm
 
 <br>
 
+**Applications**
+
+| Product: | URL: | Status: |
+| --- | --- | --- |
+| FireFox | | active |
+| Irfanview | | active |
+| NotePad++ | | active |
+| Opera | https://www.opera.com/ | active |
+| PDF Reader -> Foxit Reader | https://www.foxitsoftware.com/pdf-reader/ | active |
+| nPOPuk | https://npopuk.org.uk/ | active |
+| XPSetupLauncher | ??? | obsolete |
+
+<br>
+
 More software added later...
