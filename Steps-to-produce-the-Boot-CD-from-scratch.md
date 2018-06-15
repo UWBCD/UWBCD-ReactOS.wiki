@@ -24,7 +24,14 @@ Reason: https://www.reactos.org/wiki/File_Systems#NTFS
 **6.) Install your software**  
 Boot your stick and install your software.  
 
-**7.) Copy your stick into the ISO**  
+You can now...  
+**7a.) Create a VM**  
+Therefor you create with Rufos a VHD-Image and follow this guide to make a VM out of it:  
+http://reflect.macrium.com/help/v5/how_to/imgtovhd/create_a_virtual_machine_using_imgtovhd.htm  
+You can also use our VHD-Files from https://github.com/UWBCD/UWBCD-ReactOS/releases!  
+
+And/Or...  
+**7b.) Copy your stick into the ISO**  
 Copy the content of your stick with UltraISO into the empty ISO-File.  
 Use this empty ISO because it includes the original ReactOS-Bootloader 'FreeLoader'!  
 https://www.ezbsystems.com/ultraiso/index.html  
