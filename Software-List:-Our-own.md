@@ -30,3 +30,10 @@ Licenses (L):
 <br>
 
 Discussion in the forum: https://groups.google.com/forum/#!topic/uwbcd/U4T3hzILXuQ  
+
+<br>
+
+More software that can be included:  
+https://www.lifewire.com/vnc-free-software-downloads-818116  
+https://www.hiren.info/articles/recovery/hard-drive-data-recovery-freeware-programs  
+https://www.lifewire.com/free-data-recovery-software-tools-2622893  
