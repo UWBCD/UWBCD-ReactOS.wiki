@@ -4,18 +4,18 @@ Here is a list of new, up-to-date, free software that is suggested to be include
 
 | L: | Company: | Name: | URL: | Status: |
 | --- | --- | --- | --- | --- |
-| O | Mozilla | Firefox ESR | https://www.mozilla.org/en-US/firefox/organizations/all/ | |
+| O | Mozilla | Firefox ESR | https://www.mozilla.org/en-US/firefox/organizations/all/ | Installs |
 | F | XnSoft | XnViewMp | https://www.xnview.com/en/xnviewmp/ | |
 | O | VideoLAN | VLC | https://www.videolan.org/vlc/index.html | |
 | F | Adobe | Acrobat Reader | https://get.adobe.com/de/reader/otherversions/ | |
 | O | Private | 7-Zip | https://www.7-zip.org/ | Installs |
 | O | Private | Double Commander | https://doublecmd.sourceforge.io/ | Installs |
-| O | Private | Notepad++ | https://notepad-plus-plus.org/ | |
+| O | Private | Notepad++ | https://notepad-plus-plus.org/ | Installs |
 | F | Avast | Free Antivirus | https://www.avast.com/en-us/free-antivirus-download | Install fails |
 | F | Safer-Networking | Spybot Search & Destroy (S&D) | https://www.safer-networking.org/dl/ | |
-| F | MiniTool | Partition Wizard Free | https://www.partitionwizard.com/download.html | |
+| F | MiniTool | Partition Wizard Free | https://www.partitionwizard.com/download.html | Installs |
 | F | CCleaner | Recuva | https://www.ccleaner.com/recuva/download | |
-| F | Puran Software | File Recovery | http://www.puransoftware.com/File-Recovery-Download.html | |
+| F | Puran Software | File Recovery | http://www.puransoftware.com/File-Recovery-Download.html | Installs |
 | O | Private | Eraser | https://eraser.heidi.ie/download/ | Install fails -> Portable App |
 | O | Private | UltraDefrag | http://ultradefrag.sourceforge.net/de/index.html?download | |
 | F | ??? | Teamviewer | ??? | |
