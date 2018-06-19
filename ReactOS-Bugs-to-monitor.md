@@ -1,5 +1,8 @@
 **ReactOS Bugs to monitor**
 
+??? - Direct delete with Shift+Del  
+???  
+
 CORE-7826 - ReactOS does not boot from a USB flash drive.  
 https://jira.reactos.org/browse/CORE-7826  
 
