@@ -29,6 +29,7 @@ You can now...
 Therefor you create with Rufos a VHD-Image and follow this guide to make a VM out of it:  
 http://reflect.macrium.com/help/v5/how_to/imgtovhd/create_a_virtual_machine_using_imgtovhd.htm  
 You can also use our VHD-Files from https://github.com/UWBCD/UWBCD-ReactOS/releases!  
+Please read also: https://github.com/UWBCD/UWBCD-ReactOS/wiki/Set-up-a-ReactOS-VM  
 
 And/Or...  
 **7b.) Copy your stick into the ISO**  
