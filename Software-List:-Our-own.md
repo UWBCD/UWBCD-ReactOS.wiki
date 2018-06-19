@@ -13,7 +13,7 @@ Here is a list of new, up-to-date, free software that is suggested to be include
 | O | Private | Notepad++ | https://notepad-plus-plus.org/ | Installs |
 | F | Avast | Free Antivirus | https://www.avast.com/en-us/free-antivirus-download | Install fails |
 | F | Safer-Networking | Spybot Search & Destroy (S&D) | https://www.safer-networking.org/dl/ | |
-| F | MiniTool | Partition Wizard Free | https://www.partitionwizard.com/download.html | Installs |
+| F | MiniTool | Partition Wizard Free | https://www.partitionwizard.com/download.html | Installs (on Workstation) |
 | F | CCleaner | Recuva | https://www.ccleaner.com/recuva/download | |
 | F | Puran Software | File Recovery | http://www.puransoftware.com/File-Recovery-Download.html | Installs |
 | O | Private | Eraser | https://eraser.heidi.ie/download/ | Install fails -> Portable App |
