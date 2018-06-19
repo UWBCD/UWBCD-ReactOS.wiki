@@ -1,0 +1,1 @@
+In VirtualBox: https://reactos.org/wiki/VirtualBox#Getting_debug_output
