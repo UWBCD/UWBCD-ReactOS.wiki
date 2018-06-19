@@ -1,4 +1,10 @@
-ReactOS Bugs to monitor
+**ReactOS Bugs to monitor**
 
 CORE-7826 - ReactOS does not boot from a USB flash drive.  
 https://jira.reactos.org/browse/CORE-7826  
+
+CORE-14738 - Installer of Eraser doesn't work  
+https://jira.reactos.org/browse/CORE-14738  
+
+CORE-14739 - Can't install Avast Free Antivirus  
+https://jira.reactos.org/browse/CORE-14739  
