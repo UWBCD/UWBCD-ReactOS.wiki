@@ -18,3 +18,6 @@ https://jira.reactos.org/browse/CORE-14738
 
 CORE-14739 - Can't install Avast Free Antivirus  
 https://jira.reactos.org/browse/CORE-14739  
+
+CORE-14741 - Recuva installer have no functionality  
+https://jira.reactos.org/browse/CORE-14741  
