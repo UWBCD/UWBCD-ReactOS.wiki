@@ -44,3 +44,8 @@ You can use the file in the folder UBCD_-_Config_File_for_ReactOS in our reposit
 
 **9.) Bring the UWBCD-R to a CD/DVD/USB-Stick**  
 Follow the wiki https://github.com/UWBCD/UWBCD-REACTOS/wiki/Using-the-Boot-CD.  
+
+<br>
+
+Here is a other way how you can produce a Boot CD:  
+https://github.com/UWBCD/UWBCD-ReactOS/wiki/Steps-to-produce-the-Boot-CD-from-scratch,-2
