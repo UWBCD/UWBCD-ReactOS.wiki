@@ -10,7 +10,7 @@ New USB-Driver
 CORE-7826 - ReactOS does not boot from a USB flash drive.  
 https://jira.reactos.org/browse/CORE-7826  
 
-CORE-8808 - No Close/Maximize/Minimize buttons in Firefox 33
+CORE-8808 - No Close/Maximize/Minimize buttons in Firefox 33  
 https://jira.reactos.org/browse/CORE-8808  
 
 CORE-14738 - Installer of Eraser doesn't work  
