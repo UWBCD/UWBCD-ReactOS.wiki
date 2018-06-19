@@ -3,9 +3,11 @@
 ??? - Direct delete with Shift+Del  
 ???  
 
-NTFS Support
+??? - NTFS Support  
+???  
 
-New USB-Driver
+??? - New USB-Driver  
+???  
 
 CORE-7826 - ReactOS does not boot from a USB flash drive.  
 https://jira.reactos.org/browse/CORE-7826  
