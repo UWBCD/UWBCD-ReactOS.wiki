@@ -25,10 +25,6 @@ Found by: VLC, Spybot S&D, UltraDefrag, XnViewMP
 ???  
 https://www.reactos.org/forum/viewtopic.php?f=4&t=17234  
 
-??? - Problem with MSVCR90.dll by Spybot S&D  
-???  
-https://www.reactos.org/forum/viewtopic.php?f=4&t=17234  
-
 CORE-7826 - ReactOS does not boot from a USB flash drive.  
 https://jira.reactos.org/browse/CORE-7826  
 
