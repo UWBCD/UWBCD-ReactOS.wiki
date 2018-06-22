@@ -1,13 +1,33 @@
 **ReactOS Bugs to monitor**
 
+??? - 'CMP_WaitNoPendingInstallEvents() failed!' on moded LiveCD  
+???  
+https://www.reactos.org/forum/viewtopic.php?f=4&t=17232  
+
 ??? - Direct delete with Shift+Del  
 ???  
+https://www.reactos.org/forum/viewtopic.php?f=4&t=17234  
 
 ??? - NTFS Support  
 ???  
+https://www.reactos.org/forum/viewtopic.php?f=4&t=17234  
+
+??? - Support for NTFS-WinXP-Driver  
+???  
+https://www.reactos.org/forum/viewtopic.php?f=4&t=17234  
 
 ??? - New USB-Driver  
 ???  
+https://www.reactos.org/forum/viewtopic.php?f=4&t=17234  
+
+??? - Nullsoft-Installer-Problem when installer try to install in %SystemDrive%  
+Found by: VLC, Spybot S&D, UltraDefrag, XnViewMP  
+???  
+https://www.reactos.org/forum/viewtopic.php?f=4&t=17234  
+
+??? - Problem with MSVCR90.dll by Spybot S&D  
+???  
+https://www.reactos.org/forum/viewtopic.php?f=4&t=17234  
 
 CORE-7826 - ReactOS does not boot from a USB flash drive.  
 https://jira.reactos.org/browse/CORE-7826  
