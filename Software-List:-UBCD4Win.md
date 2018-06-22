@@ -47,7 +47,265 @@ https://web.archive.org/web/20131208175746/http://ubcd4win.com/contents.htm
 
 <br>
 
-More software added later...
+**CD Burning Applications**
+
+| I: | Product: | URL: | Status: |
+| --- | --- | --- | --- |
+| | DeepBurner | | |
+| | DVD RAM | | |
+| | Express Burn | | |
+| | SmallCD | | |
+
+<br>
+
+**Commercial software Plugins -note-:requires license and files to build**
+
+| I: | Product: | URL: | Status: |
+| --- | --- | --- | --- |
+| | Ghost | | |
+| N | Kaspersky AV | | |
+
+<br>
+
+**Disk Tools - Backup/Cloning**
+
+| I: | Product: | URL: | Status: |
+| --- | --- | --- | --- |
+| | CopyWipe | | |
+| | Disk Copy | | |
+| | Disk Image | | |
+| | DriveImage XML | | |
+| | ImgMaker | | |
+| | RawCopy | | |
+| | SelfImage | | |
+
+<br>
+
+**Disk Tools - Defrag**
+
+| I: | Product: | URL: | Status: |
+| --- | --- | --- | --- |
+| | AusLogics Defrag | | |
+| ? | Defraggler | | |
+| | Dirms | | |
+
+<br>
+
+**Disk Tools - Diagnostic**
+
+| I: | Product: | URL: | Status: |
+| --- | --- | --- | --- |
+| | Bst5 | | |
+| ? | chkdsk | | |
+| | DskChkup | | |
+| | Disk Check | | |
+| | HDTune | | |
+| | WinDLG | | |
+
+<br>
+
+**Disk Tools - Partition**
+
+| I: | Product: | URL: | Status: |
+| --- | --- | --- | --- |
+| | Boot Build | | |
+| | MbrFix | | |
+| | MBRWiz | | |
+| | TestDisk | | |
+
+<br>
+
+**Disk Tools - Security**
+
+| I: | Product: | URL: | Status: |
+| --- | --- | --- | --- |
+| ? | CCleaner | | |
+| | Drive Erase | | |
+| | Disk Wipe | | |
+| I | Eraser | | |
+| | Index.dat Suite | | |
+
+<br>
+
+**File Management - Compression**
+
+| I: | Product: | URL: | Status: |
+| --- | --- | --- | --- |
+| | IZArc | | |
+| I | 7-Zip | | |
+
+<br>
+
+**File Management - Explorers**
+
+| I: | Product: | URL: | Status: |
+| --- | --- | --- | --- |
+| | a43 | | |
+| | Agent Ransack | | |
+| | freeCommander | | |
+| | Space Monger | | |
+| | Tiny Hexer | | |
+| | WinDir Stat | | |
+| | xplorer2 Lite | | |
+
+<br>
+
+**File Management - Recovery**
+
+| I: | Product: | URL: | Status: |
+| --- | --- | --- | --- |
+| | DBXtract | | |
+| | Disk Investigator | | |
+| | Fab's AutoBackup | | |
+| | File Recovery | | |
+| | Floppy Repair | | |
+| | Free Undelete | | |
+| | Handy Recovery | | |
+| | Recovery Manager | | |
+| I | Recuva | | |
+| | Restoration | | |
+| | UnChk | | |
+| | Swiss Knife | | |
+| | Unstop Copier | | |
+
+<br>
+
+**Games**
+
+| I: | Product: | URL: | Status: |
+| --- | --- | --- | --- |
+| | Arcade! | | |
+| N | MS Games | | |
+| | Same Game | | |
+
+<br>
+
+**Linux Tools**
+
+| I: | Product: | URL: | Status: |
+| --- | --- | --- | --- |
+| | Explore2fs | | |
+| | R-Linux | | |
+
+<br>
+
+**MultiBoot Tools**
+
+| I: | Product: | URL: | Status: |
+| --- | --- | --- | --- |
+| | MemTest86+ | | |
+| | Vista Recovery Console | | |
+
+<br>
+
+**Network Tools**
+
+| I: | Product: | URL: | Status: |
+| --- | --- | --- | --- |
+| | FileZilla | | |
+| | IP Sniffer | | |
+| | IPScan | | |
+| | LAN Monitor | | |
+| | NetStumbler | | |
+| | Network ConfigTool | | |
+| | NIC Speed | | |
+| | nwdskpe | | |
+| ? | Putty | | |
+| ? | Real VNC Server | | |
+| | Quick 'n Easy FTP Server | | |
+| ? | Tight VNC Viewer | | |
+| ? | UltraVNC | | |
+| ? | VNC Neighborhood | | |
+
+<br>
+
+**Password Tools**
+
+| I: | Product: | URL: | Status: |
+| --- | --- | --- | --- |
+| | Erunt | | |
+| | Fix HDC | | |
+| | Fix IDE | | |
+| | RegBrws | | |
+| | RegCleaner | | |
+| | RegResWiz | | |
+| | RegShot | | |
+| | ServicesPE | | |
+| | Windows Registry Analyzer | | |
+
+<br>
+
+**Shell Features**
+
+| I: | Product: | URL: | Status: |
+| --- | --- | --- | --- |
+| | ASPI | | |
+| | AutoRun | | |
+| | atapi_824146 | | |
+| | BartPE | | |
+| | CHM, HLP, WSH, USB Support | | |
+| | dcomlaunch | | |
+| | Dialup | | |
+| | DosPE | | |
+| | GeoShell | | |
+| | Keyboard support | | |
+| | MMC Update | | |
+| | mstsc | | |
+| | Mouse support | | |
+| | nu2menu | | |
+| | peinst | | |
+| | penetcfg | | |
+| | PPOE2k3 | | |
+| | PPOEXP | | |
+| | RAM Profiles | | |
+| | UnxUtils | | |
+| | VBdlls | | |
+
+<br>
+
+**System Information Tools - Benchmark Tools**
+
+| I: | Product: | URL: | Status: |
+| --- | --- | --- | --- |
+| | CPU Bench | | |
+| | Dead Pixel Tester | | |
+| | MemTest | | |
+| | P95 | | |
+| | Quick Bench | | |
+| | StraightMark | | |
+
+<br>
+
+**System Information Tools - Information & Diagnostic Tools**
+
+| I: | Product: | URL: | Status: |
+| --- | --- | --- | --- |
+| | CPUz | | |
+| | Driver Wizard | | |
+| | KeyFinder | | |
+| | Nero InfoTool | | |
+| | SpeedFan | | |
+| | System Info | | |
+| | Unknown Devices | | |
+| | WinAudit | | |
+| | WinCPUID | | |
+| | WUL | | |
+
+<br>
+
+**UBCD4Win Exclusive Tools**
+
+| I: | Product: | URL: | Status: |
+| --- | --- | --- | --- |
+| | The "Core" | | |
+| | RamDrive | | |
+| | Tom's MyInfo | | |
+| | RunScanner | | |
+| | Joshua's Localization | | |
+
+<br>
+
+More information to the programs later...
 
 <br>
 
