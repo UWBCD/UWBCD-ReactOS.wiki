@@ -39,7 +39,7 @@ Here is a list of new, up-to-date, free software that is suggested to be include
 | F | Avast | Free Antivirus | https://www.avast.com/en-us/free-antivirus-download | Install fails |
 | F | Safer-Networking | Spybot Search & Destroy (S&D) (*1) (*2) | https://www.safer-networking.org/dl/ | Installs |
 
-*1: Version 2.4.x
+*1: Version 2.4.x  
 *2: Needs 'Microsoft Visual C++ 2008 Redistributable Package'
 
 <br>
