@@ -1,25 +1,91 @@
 Here is a list of new, up-to-date, free software that is suggested to be included in later versions.
+
 <br>
-<br>
+
+**Browser**
 
 | L: | Company: | Name: | URL: | Status: |
 | --- | --- | --- | --- | --- |
-| O | Mozilla | Firefox ESR | https://www.mozilla.org/en-US/firefox/organizations/all/ | Installs |
-| F | XnSoft | XnViewMp | https://www.xnview.com/en/xnviewmp/ | |
-| O | VideoLAN | VLC | https://www.videolan.org/vlc/index.html | |
+| O | Mozilla | Firefox (ESR) (*1) | https://www.mozilla.org/en-US/firefox/organizations/all/ | Installs |
+
+*1: Version 48.x
+
+<br>
+
+**File Viewer**
+
+| L: | Company: | Name: | URL: | Status: |
+| --- | --- | --- | --- | --- |
+| F | XnSoft | XnViewMp | https://www.xnview.com/en/xnviewmp/ | Installs |
+| O | VideoLAN | VLC | https://www.videolan.org/vlc/index.html | Install fails |
 | F | Adobe | Acrobat Reader | https://get.adobe.com/de/reader/otherversions/ | Install fails |
+
+<br>
+
+**File Management**
+
+| L: | Company: | Name: | URL: | Status: |
+| --- | --- | --- | --- | --- |
 | O | Private | 7-Zip | https://www.7-zip.org/ | Installs |
 | O | Private | Double Commander | https://doublecmd.sourceforge.io/ | Installs |
 | O | Private | Notepad++ | https://notepad-plus-plus.org/ | Installs |
+
+<br>
+
+**Anti Malware**
+
+| L: | Company: | Name: | URL: | Status: |
+| --- | --- | --- | --- | --- |
 | F | Avast | Free Antivirus | https://www.avast.com/en-us/free-antivirus-download | Install fails |
-| F | Safer-Networking | Spybot Search & Destroy (S&D) | https://www.safer-networking.org/dl/ | |
-| F | MiniTool | Partition Wizard Free | https://www.partitionwizard.com/download.html | Installs (on Workstation) |
+| F | Safer-Networking | Spybot Search & Destroy (S&D) (*1) (*2) | https://www.safer-networking.org/dl/ | Installs |
+
+*1: Version 2.4.x
+*2: Needs 'Microsoft Visual C++ 2008 Redistributable Package'
+
+<br>
+
+**Partition Management**
+
+| L: | Company: | Name: | URL: | Status: |
+| --- | --- | --- | --- | --- |
+| F | MiniTool | Partition Wizard Free (*1) | https://www.partitionwizard.com/download.html | Installs |
+
+*1: ReactOS must be configured as a Workstation (not Server)!
+
+<br>
+
+**Data Recovery**
+
+| L: | Company: | Name: | URL: | Status: |
+| --- | --- | --- | --- | --- |
 | F | CCleaner | Recuva | https://www.ccleaner.com/recuva/download | Install fails |
 | F | Puran Software | File Recovery | http://www.puransoftware.com/File-Recovery-Download.html | Installs |
+
+<br>
+
+**Advanced File Management**
+
+| L: | Company: | Name: | URL: | Status: |
+| --- | --- | --- | --- | --- |
 | O | Private | Eraser | https://eraser.heidi.ie/download/ | Install fails -> Portable App |
-| O | Private | UltraDefrag | http://ultradefrag.sourceforge.net/de/index.html?download | |
-| F | ??? | Teamviewer | ??? | Install fails |
-| ? | ??? | A VNC Client | ??? | |
+| O | Private | UltraDefrag | http://ultradefrag.sourceforge.net/de/index.html?download | Installs |
+
+<br>
+
+**Remote Control**
+
+| L: | Company: | Name: | URL: | Status: |
+| --- | --- | --- | --- | --- |
+| F | TeamViewer GmbH | TeamViewer | https://www.teamviewer.com/en/download/windows/ | Install fails |
+| ? | ??? | A VNC Client | ??? | ??? |
+
+<br>
+
+**Runtimes**
+
+| L: | Company: | Name: | URL: | Status: |
+| --- | --- | --- | --- | --- |
+| F | Microsoft | Visual C++ 2008 Redistributable Package | https://www.microsoft.com/en-us/download/details.aspx?id=26368 | ??? |
 
 <br>
 
