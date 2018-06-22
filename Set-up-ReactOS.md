@@ -8,4 +8,5 @@ The installer didn't want install the program due to "Windows Server is not supp
 
 **In our Test Case the ReacOS-VM shouldn't be rebooted after adding the Registry-Keys! Install immediately after adding them!**  
 
-The Registry-Keys in our repo: https://github.com/UWBCD/UWBCD-ReactOS/tree/master/Make_Workstation  
+The Registry-Keys in our repo:  
+https://github.com/UWBCD/UWBCD-ReactOS/tree/master/Make_Workstation  
