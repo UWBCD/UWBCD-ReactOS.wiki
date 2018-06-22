@@ -5,6 +5,7 @@ To-Dos:
 - Set up DigitalOcean DNS
 - Set up Backups
 - Maybe 'sort-out' the underlying UBCD to get UWBCD on a CD (650MB/700MB-Limit)
+- Maybe remove the option to install ReactOS with the CD to make the CD smaller (650MB/700MB-Limit)
 - Make the CD feature equal to the Ultimate Boot CD 4 Windows
 - Make the CD feature equal to Hiren's Boot CD
 - Better including of ReactOS into the UBCD
