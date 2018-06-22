@@ -95,6 +95,12 @@ Licenses (L):
 
 <br>
 
+Alternative Programs on the list:
+- Double Commander -> Midnight Commander for Windows
+- VLC Player -> SMPlayer
+
+<br>
+
 Status:  
 Tested with: liveusb-ReactOS-0.4.8-RC0-vgal.iso
 
