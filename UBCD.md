@@ -1,1 +1,9 @@
-Ultimate Boot CD (UBCD) http://www.ultimatebootcd.com/
+Ultimate Boot CD (UBCD)  
+http://www.ultimatebootcd.com/  
+
+<br>
+
+The UBCD includes 'Parted Magic'...  
+We will later maybe remove this distribution...
+
+More information about 'Parted Magic' will then follow here...
