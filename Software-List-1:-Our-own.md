@@ -36,7 +36,7 @@ Here is a list of new, up-to-date, free software that is suggested to be include
 | L: | Company: | Name: | URL: | Status: |
 | --- | --- | --- | --- | --- |
 | O | Private | 7-Zip | https://www.7-zip.org/ | Installs |
-| O | Private | Midnight Commander for Windows |  |  |
+| O | Private | Midnight Commander for Windows | https://sourceforge.net/projects/mcwin32/ |  |
 
 <br>
 
