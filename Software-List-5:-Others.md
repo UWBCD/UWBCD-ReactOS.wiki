@@ -4,7 +4,7 @@ Page to note the 'Others' BootCDs that's around...
 
 **Hiren’s BootCD PE x64 (v1.0.1)**  
 Fan-Project as followup to 'Hiren's BootCD 15.2'.  
-http://www.hirensbootcd.org/  
+https://www.hirensbootcd.org/  
 https://www.hirensbootcd.org/download/  
 http://www.majorgeeks.com/files/details/hirens_bootcd.html  
 
