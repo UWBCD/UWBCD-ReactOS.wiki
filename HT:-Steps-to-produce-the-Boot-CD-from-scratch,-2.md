@@ -10,4 +10,4 @@ Here are other "Steps to produce the Boot CD from scratch", delivered by @skydec
 4.) Now you can work normaly with the LiveCD on the HDD and you can add and test programs
 
 5.) Later you can just return everything into an ISO  
-Look e.g. here for it: https://github.com/UWBCD/UWBCD-ReactOS/wiki/Steps-to-produce-the-Boot-CD-from-scratch
+Look e.g. here for it: https://github.com/UWBCD/UWBCD-ReactOS/wiki/HT:-Steps-to-produce-the-Boot-CD-from-scratch
