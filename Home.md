@@ -1,1 +1,1 @@
-Welcome to the UWBCD-REACTOS wiki!
+Welcome to the UWBCD-ReactOS wiki!
