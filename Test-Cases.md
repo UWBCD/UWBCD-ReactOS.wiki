@@ -21,9 +21,9 @@ Releases will be labeled with the extension 'TCN' at the end.
 **Test Case: ReactOS**  
 Almost like the Test Case 'New', but with from the ReactOS Community tested software/versions.  
 Releases will be labeled with the extension 'TCR' at the end.  
-https://github.com/UWBCD/UWBCD-REACTOS/wiki/Test-Case:-ReactOS  
+https://github.com/UWBCD/UWBCD-ReactOS/wiki/Test-Cases:-ReactOS  
 <br>
 <br>
 We will release ReactOS-VMs and UWBCDs for testing...  
 Here you can find instructions on using the Boot CD:  
-https://github.com/UWBCD/UWBCD-REACTOS/wiki/Using-the-Boot-CD  
+https://github.com/UWBCD/UWBCD-ReactOS/wiki/3.)-Using-the-Boot-CD  
