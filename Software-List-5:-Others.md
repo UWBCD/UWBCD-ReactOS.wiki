@@ -5,9 +5,10 @@ Page to note the 'Others' BootCDs that's around...
 **Hiren’s BootCD PE x64 (v1.0.1)**  
 Fan-Project as followup to 'Hiren's BootCD 15.2'.  
 http://www.hirensbootcd.org/  
-https://www.hirensbootcd.org/download/
+https://www.hirensbootcd.org/download/  
+http://www.majorgeeks.com/files/details/hirens_bootcd.html  
 
-The software-list of 'Hiren’s BootCD PE x64 (v1.0.1)' will follow here later...
+The software-list of 'Hiren’s BootCD PE x64 (v1.0.1)' will follow here later...  
 
 <br>
 
@@ -15,7 +16,7 @@ The software-list of 'Hiren’s BootCD PE x64 (v1.0.1)' will follow here later..
 Also an unofficial followup of 'Hiren's BootCD 15.2'...  
 https://www.ghacks.net/2017/01/19/medicat-dvd-bootable-toolkit-with-windows-10-winpe/  
 
-The software-list of 'MediCat DVD' will follow here maybe later...
+The software-list of 'MediCat DVD' will follow here maybe later...  
 
 <br>
 
@@ -28,3 +29,11 @@ More information maybe later...
 More information maybe later...  
 http://dlcboot.com/  
 http://dlcboot.com/Demo.html  
+
+<br>
+
+**Hirens Boot DVD 15.2 Restored Edition 1.1-Proteus**  
+Warez-Edition...  
+ftp://193.192.37.3/download/distributive/HBCD/Hirens.Boot.DVD.15.2.Restored.Edition.1.1-Proteus/proteus.html  
+
+The software-list of 'Hirens Boot DVD 15.2 Restored Edition 1.1-Proteus' will follow here later...  
