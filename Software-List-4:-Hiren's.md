@@ -11,7 +11,6 @@ We, in our project UWBCD, don't include illegal distributed software!
 But, to be true, Hiren's Boot CD is also a good reverence for free Windows-Software for a System Repair CD that run in a read-only-mode!  
 So we link it here anyway to have a look on the free software that is included in Hiren's and derivatives.  
 https://www.hiren.info/pages/bootcd  
-ftp://193.192.37.3/download/distributive/HBCD/Hirens.Boot.DVD.15.2.Restored.Edition.1.1-Proteus/proteus.html  
 
 And here the German Wikipedia-Article for those who can read it:  
 https://de.wikipedia.org/wiki/Hiren%E2%80%99s_BootCD  
