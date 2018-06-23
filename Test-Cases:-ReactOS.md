@@ -14,13 +14,3 @@ http://vgal.ru.com/category/reactos/
 
 And here is the list of software we included (just they with status 'Works'):  
 https://github.com/UWBCD/UWBCD-ReactOS/wiki/Software-List-2:-ReactOS  
-
-<br>
-
-**How we created the VM/CD:**  
-We copied the LiveCD-ISO with clonezilla into a VirtualBox VM.  
-
-**AND HERE WE STICK !!! ^^**  
-
-If you run into errors by booting clonezilla in the VM, check this:  
-https://hereirestinremorse.wordpress.com/virtualbox/this-kernel-requires-an-x86-64-cpu-but-only-detected-an-i686-cpu-unable-to-boot-please-use-a-kernel-appropriate-for-your-cpu/  
