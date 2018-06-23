@@ -13,7 +13,7 @@ In this Test Case we use a 'VGal Build' because of the better USB-Support.
 http://vgal.ru.com/category/reactos/  
 
 And here is the list of software we included (just they with status 'Works'):  
-https://github.com/UWBCD/UWBCD-REACTOS/wiki/Software-List:-ReactOS  
+https://github.com/UWBCD/UWBCD-ReactOS/wiki/Software-List-2:-ReactOS  
 
 <br>
 
