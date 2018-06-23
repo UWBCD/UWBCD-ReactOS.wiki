@@ -22,13 +22,21 @@ Here is a list of new, up-to-date, free software that is suggested to be include
 
 <br>
 
+**More Office**
+
+| L: | Company: | Name: | URL: | Status: |
+| --- | --- | --- | --- | --- |
+| O | Private | Greenshot | http://getgreenshot.org/downloads/ | |
+| O | Private | Notepad++ | https://notepad-plus-plus.org/ | Installs |
+
+<br>
+
 **File Management**
 
 | L: | Company: | Name: | URL: | Status: |
 | --- | --- | --- | --- | --- |
 | O | Private | 7-Zip | https://www.7-zip.org/ | Installs |
-| O | Private | Double Commander | https://doublecmd.sourceforge.io/ | Installs |
-| O | Private | Notepad++ | https://notepad-plus-plus.org/ | Installs |
+| O | Private | Midnight Commander for Windows |  |  |
 
 <br>
 
@@ -89,15 +97,21 @@ Here is a list of new, up-to-date, free software that is suggested to be include
 
 <br>
 
-Licenses (L):
-- O: OpenSource
-- F: FreeWare
+**Alternative Programs on the list**
+
+| L: | Company: | Name: | URL: | Status: |
+| --- | --- | --- | --- | --- |
+| O | Private | Double Commander | https://doublecmd.sourceforge.io/ | Installs |
+| O | Private | SMPlayer |  |  |
+
+- Midnight Commander for Windows -> Double Commander
+- VLC Player -> SMPlayer
 
 <br>
 
-Alternative Programs on the list:
-- Double Commander -> Midnight Commander for Windows
-- VLC Player -> SMPlayer
+Licenses (L):
+- O: OpenSource
+- F: FreeWare
 
 <br>
 
