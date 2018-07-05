@@ -45,6 +45,7 @@ Here is a list of new, up-to-date, free software that is suggested to be include
 | L: | Company: | Name: | URL: | Status: |
 | --- | --- | --- | --- | --- |
 | F | Avast | Free Antivirus | https://www.avast.com/en-us/free-antivirus-download | Install fails |
+| F | VirusTotal | Uploader | https://www.virustotal.com/de/documentation/desktop-applications/windows-uploader | ??? |
 | F | Safer-Networking | Spybot Search & Destroy (S&D) (*1) (*2) | https://www.safer-networking.org/dl/ | Installs |
 
 *1: Version 2.4.x  
@@ -77,6 +78,14 @@ Here is a list of new, up-to-date, free software that is suggested to be include
 | --- | --- | --- | --- | --- |
 | O | Private | Eraser | https://eraser.heidi.ie/download/ | Install fails -> Portable App |
 | O | Private | UltraDefrag | http://ultradefrag.sourceforge.net/de/index.html?download | Installs |
+
+<br>
+
+**Forensic**
+
+| L: | Company: | Name: | URL: | Status: |
+| --- | --- | --- | --- | --- |
+| ? | ??? | ??? | ??? | ??? |
 
 <br>
 
