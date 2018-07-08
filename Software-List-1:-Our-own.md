@@ -93,6 +93,7 @@ Here is a list of new, up-to-date, free software that is suggested to be include
 
 | L: | Company: | Name: | URL: | Status: |
 | --- | --- | --- | --- | --- |
+| ? | ??? | Option to find internal & external IP Address | ??? | ??? |
 | O | University of Tsukuba | SoftEther VPN | https://www.softether.org/ | ??? |
 | F | TeamViewer GmbH | TeamViewer | https://www.teamviewer.com/en/download/windows/ | Install fails |
 | ? | ??? | A VNC Client | ??? | ??? |
